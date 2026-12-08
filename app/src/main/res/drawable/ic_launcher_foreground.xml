@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- page -->
+    <path android:fillColor="#FBF7F0" android:pathData="M34,30h40a4,4 0,0 1,4 4v40a4,4 0,0 1,-4 4h-40a4,4 0,0 1,-4 -4v-40a4,4 0,0 1,4 -4z"/>
+    <!-- binding -->
+    <path android:fillColor="#7A1714" android:pathData="M30,34a4,4 0,0 1,4 -4h3v48h-3a4,4 0,0 1,-4 -4z"/>
+    <!-- ruled lines -->
+    <path android:strokeColor="#E4DACD" android:strokeWidth="1.6" android:pathData="M41,43h33M41,51h33M41,59h33M41,67h33"/>
+    <!-- margin column -->
+    <path android:strokeColor="#A3231F" android:strokeWidth="1.8" android:pathData="M62,34v40"/>
+    <!-- entries -->
+    <path android:strokeColor="#1E1714" android:strokeWidth="2.4" android:strokeLineCap="round" android:pathData="M42,47h14M42,55h10M42,63h13"/>
+    <path android:strokeColor="#1E1714" android:strokeWidth="2.4" android:strokeLineCap="round" android:pathData="M66,47h6M67,55h5M65,63h7"/>
+    <!-- day total, double rule -->
+    <path android:strokeColor="#1E1714" android:strokeWidth="1.4" android:pathData="M64,69.5h9M64,72h9"/>
+</vector>

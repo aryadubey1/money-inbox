@@ -1,0 +1,8 @@
+<resources>
+    <color name="khata_bg">#FBF7F0</color>
+    <color name="khata_red">#A3231F</color>
+    <style name="Theme.MoneyInbox" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/khata_bg</item>
+        <item name="android:colorAccent">@color/khata_red</item>
+    </style>
+</resources>

@@ -22,7 +22,7 @@ class SmsReceiver : BroadcastReceiver() {
                     if (sender.isEmpty()) continue
                     val body = msgs.joinToString("") { it.messageBody ?: "" }
                     val at = msgs.first().timestampMillis
-                    if (Ingest.accept(ctx, sender, body, at)) any = true
+                    if (Ingest.acceptSms(ctx, sender, body, at)) any = true
                 }
                 if (any) Ingest.enqueue(ctx)
             } finally {

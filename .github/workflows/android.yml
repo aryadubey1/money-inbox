@@ -2,7 +2,7 @@ name: android
 
 on:
   push:
-    branches: [main]
+    branches: [main, 'dev/**']
     tags: ['v*']
   pull_request:
 
@@ -23,13 +23,27 @@ jobs:
         run: echo "sdk.dir=$ANDROID_HOME" > local.properties
       - uses: gradle/actions/setup-gradle@v4
 
-      - name: Unit tests
+      - name: Unit + screenshot tests
         run: ./gradlew --no-daemon testDebugUnitTest
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: app/build/screenshots/*.png
+          if-no-files-found: ignore
+
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: test-reports
+          path: app/build/reports/tests/
+          if-no-files-found: ignore
 
       - name: Version
         id: ver
         run: |
-          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then V="${GITHUB_REF_NAME#v}"; else V="0.1.0-${GITHUB_SHA::7}"; fi
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then V="${GITHUB_REF_NAME#v}"; else V="0.2.0-${GITHUB_SHA::7}"; fi
           echo "name=$V" >> "$GITHUB_OUTPUT"
 
       - name: Signed release APK

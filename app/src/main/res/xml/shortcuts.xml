@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="cash"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_cash"
+        android:shortcutShortLabel="@string/shortcut_cash"
+        android:shortcutLongLabel="@string/shortcut_cash_long">
+        <intent
+            android:action="tech.aryadubey.moneyinbox.CASH"
+            android:targetPackage="tech.aryadubey.moneyinbox"
+            android:targetClass="tech.aryadubey.moneyinbox.MainActivity" />
+    </shortcut>
+</shortcuts>
